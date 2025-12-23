@@ -1,0 +1,5 @@
+{
+  "name": "Musical Delight - AI Piano",
+  "description": "A high-fidelity, interactive piano web application featuring a bubble visualizer, keyboard support, and an AI Composer powered by Gemini to generate melodies.",
+  "requestFramePermissions": []
+}
